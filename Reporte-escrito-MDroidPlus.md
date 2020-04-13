@@ -1,14 +1,14 @@
 ![](https://raw.github.com/jssosa10/Taller-MutationTesting/master/common/images/logo-uniandes.png)
 
-# Compilación MDroid+
+## Compilación MDroid+
 
-# Ejecución MDroid+ habilitando multithreading
+## Ejecución MDroid+ habilitando multithreading
 
-# Ejecución MDroid+ desabilitando multithreading
+## Ejecución MDroid+ desabilitando multithreading
 
-# Mutantes y selección de 10 para ejercicio
+## Mutantes y selección de 10 para ejercicio
 
-# Comportamiento JUnit con los mutantes
+## Comportamiento JUnit con los mutantes
 
    * Reporte JUnit con el código original
 
@@ -32,7 +32,7 @@
 
    * Reporte JUnit con mutante 10
 
-# Monkey testing con los mutantes
+## Monkey testing con los mutantes
 
    * Reporte Monkey testing con el código original
 
