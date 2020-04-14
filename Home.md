@@ -2,7 +2,7 @@
 
 # Taller implementado
 
-[Todas las evidencias del Taller](https://github.com/jssosa10/Taller-MutationTesting)
+[Ir al taller desarrollado](https://github.com/jssosa10/Taller-MutationTesting)
 
 # Evidencias extensas
 
